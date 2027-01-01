@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Company financial snapshot</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <p id="previous" hidden></p>
+  <div id="report"></div>
+  <section>
+    <h2>Check another company</h2>
+    <p>Your file is read on this device and is not uploaded. Up to 1 MB or 5,000 filings, in the same JSON format as the sample.</p>
+    <label>Choose a company file (.json) <input type="file" id="file" accept=".json,application/json"></label>
+    <label>Or paste the file’s contents<textarea id="box" rows="6" spellcheck="false"></textarea></label>
+    <button id="go">Show summary</button>
+    <button id="reset">Back to sample company</button>
+    <p id="msg" role="status"></p>
+  </section>
+  <p class="soft">A reading aid, not an audit or financial advice. Verify figures against the filed documents before relying on them.</p>
+</main>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
